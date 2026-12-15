@@ -1,0 +1,34 @@
+
+
+# >>> graphify-important-docs
+# Só documentos importantes entram na extração semântica; o código vai por AST.
+# Pastas de configuração de agentes (boilerplate duplicado do kit)
+.agents/
+.codex/
+.opencode/
+.qoder/
+.claude/
+.cursor/
+.gemini/
+.kimi/
+.windsurf/
+.github/instructions/
+graphify-out/
+*.md
+*.mdx
+*.txt
+*.rst
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webp
+*.svg
+!README.md
+!AGENTS.md
+!CLAUDE.md
+!ARCHITECTURE.md
+!DESIGN.md
+!docs/*.md
+# <<< graphify-important-docs
